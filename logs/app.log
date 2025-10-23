@@ -1,0 +1,234 @@
+2025-10-23 13:44:19 - BookStore - INFO - Usuario autenticado: user1@gmail.com
+2025-10-23 13:44:28 - BookStore - ERROR - [FACTURACION] Error en consumer: ('_AsyncTransportBase._initate_abort() expected non-_STATE_COMPLETED', 4)
+2025-10-23 13:45:01 - BookStore - INFO - Usuario autenticado: user1@gmail.com
+2025-10-23 13:45:10 - BookStore - ERROR - Error procesando pedido: 'category'
+2025-10-23 13:45:19 - BookStore - ERROR - Error procesando pedido: 'category'
+2025-10-23 13:46:02 - BookStore - ERROR - Error procesando pedido: 'category'
+2025-10-23 13:46:52 - BookStore - ERROR - Error procesando pedido: 'category'
+2025-10-23 13:47:33 - BookStore - ERROR - Error procesando pedido: 'category'
+2025-10-23 13:49:01 - BookStore - CRITICAL - Error al iniciar: ConnectionClosedByBroker: (530) 'NOT_ALLOWED - vhost libros not found'
+2025-10-23 13:51:28 - BookStore - INFO - Usuario autenticado: user1@gmail.com
+2025-10-23 13:51:32 - BookStore - ERROR - Error procesando pedido: 'category'
+2025-10-23 13:51:57 - BookStore - ERROR - Error procesando pedido: 'category'
+2025-10-23 13:52:20 - BookStore - ERROR - Error procesando pedido: 'category'
+2025-10-23 13:52:45 - BookStore - ERROR - Error procesando pedido: 'category'
+2025-10-23 13:53:34 - BookStore - ERROR - Error procesando pedido: 'category'
+2025-10-23 13:58:46 - BookStore - INFO - Usuario autenticado: user1@gmail.com
+2025-10-23 13:58:51 - BookStore - INFO - MENSAJE ENVIADO - Exchange: pedido.directo | Routing Key: pedido.facturacion → pedido.facturacion.cola
+2025-10-23 13:58:51 - BookStore - INFO - MENSAJE ENVIADO - Exchange: pedido.directo | Routing Key: pedido.inventario → pedido.inventario.cola
+2025-10-23 13:58:51 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.segmentada | Routing Key: analitica.compra.fiction → analitica.cola
+2025-10-23 13:58:51 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.segmentada | Routing Key: inventario.fisico.actualizacion → inventario.fisico.cola
+2025-10-23 13:58:51 - BookStore - INFO - [FACTURACION] 📥 Procesando pedido 23768190 (correlationId: 347615de-2d31-41de-b73f-57afaa9cec50, retry: 0)
+2025-10-23 13:58:51 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.segmentada | Routing Key: repartidor.region.bogota → repartidor.region.bogota.cola
+2025-10-23 13:58:51 - BookStore - INFO - [INVENTARIO] 📥 Procesando pedido 23768190 (correlationId: 347615de-2d31-41de-b73f-57afaa9cec50, retry: 0)
+2025-10-23 13:58:51 - BookStore - INFO - [ANALITICA] 📥 Procesando pedido 23768190 (correlationId: 347615de-2d31-41de-b73f-57afaa9cec50, retry: 0)
+2025-10-23 13:58:51 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.difusion | Routing Key: broadcast → notificaciones, registro, monitoreo, analitica-replicada
+2025-10-23 13:58:51 - BookStore - INFO - [REPARTIDOR_BOGOTA] 📥 Procesando pedido 23768190 (correlationId: 347615de-2d31-41de-b73f-57afaa9cec50, retry: 0)
+2025-10-23 13:58:51 - BookStore - INFO - [INVENTARIO_FISICO] 📥 Procesando pedido 23768190 (correlationId: 347615de-2d31-41de-b73f-57afaa9cec50, retry: 0)
+2025-10-23 13:58:51 - BookStore - INFO - [REPARTIDOR_NACIONAL] 📥 Procesando pedido 23768190 (correlationId: 347615de-2d31-41de-b73f-57afaa9cec50, retry: 0)
+2025-10-23 13:58:51 - BookStore - INFO - [MONITOREO] 📥 Procesando pedido 23768190 (correlationId: 347615de-2d31-41de-b73f-57afaa9cec50, retry: 0)
+2025-10-23 13:58:51 - BookStore - INFO - [NOTIFICACIONES] 📥 Procesando pedido 23768190 (correlationId: 347615de-2d31-41de-b73f-57afaa9cec50, retry: 0)
+2025-10-23 13:58:51 - BookStore - INFO - [REGISTRO] 📥 Procesando pedido 23768190 (correlationId: 347615de-2d31-41de-b73f-57afaa9cec50, retry: 0)
+2025-10-23 13:58:51 - BookStore - INFO - PEDIDO CREADO - ID: 23768190 | Usuario: user1@gmail.com | Total: $38,000 | Exchange: AUTOMATICO
+2025-10-23 13:58:51 - BookStore - INFO - [ANALITICA] ✅ Pedido 23768190 procesado exitosamente
+2025-10-23 13:58:51 - BookStore - INFO - [MONITOREO] ✅ Pedido 23768190 procesado exitosamente
+2025-10-23 13:58:51 - BookStore - INFO - Pedido 23768190 procesado con correlationId 347615de-2d31-41de-b73f-57afaa9cec50
+2025-10-23 13:58:51 - BookStore - INFO - [NOTIFICACIONES] ✅ Pedido 23768190 procesado exitosamente
+2025-10-23 13:58:51 - BookStore - INFO - [REGISTRO] ✅ Pedido 23768190 procesado exitosamente
+2025-10-23 13:58:51 - BookStore - INFO - [INVENTARIO] ✅ Pedido 23768190 procesado exitosamente
+2025-10-23 13:58:51 - BookStore - INFO - [REPARTIDOR_NACIONAL] ✅ Pedido 23768190 procesado exitosamente
+2025-10-23 13:58:51 - BookStore - INFO - [REPARTIDOR_BOGOTA] ✅ Pedido 23768190 procesado exitosamente
+2025-10-23 13:58:51 - BookStore - INFO - [INVENTARIO_FISICO] ✅ Pedido 23768190 procesado exitosamente
+2025-10-23 13:58:51 - BookStore - INFO - [FACTURACION] ✅ Pedido 23768190 procesado exitosamente
+2025-10-23 13:59:23 - BookStore - INFO - MENSAJE ENVIADO - Exchange: pedido.directo | Routing Key: pedido.facturacion → pedido.facturacion.cola
+2025-10-23 13:59:23 - BookStore - INFO - MENSAJE ENVIADO - Exchange: pedido.directo | Routing Key: pedido.inventario → pedido.inventario.cola
+2025-10-23 13:59:23 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.segmentada | Routing Key: analitica.compra.technology → analitica.cola
+2025-10-23 13:59:23 - BookStore - INFO - [INVENTARIO] 📥 Procesando pedido 1951eabb (correlationId: 48ad59b0-12eb-4928-b057-3b331a9d5e8c, retry: 0)
+2025-10-23 13:59:23 - BookStore - INFO - [FACTURACION] 📥 Procesando pedido 1951eabb (correlationId: 48ad59b0-12eb-4928-b057-3b331a9d5e8c, retry: 0)
+2025-10-23 13:59:23 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.segmentada | Routing Key: inventario.fisico.actualizacion → inventario.fisico.cola
+2025-10-23 13:59:23 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.segmentada | Routing Key: repartidor.region.bogota → repartidor.region.bogota.cola
+2025-10-23 13:59:23 - BookStore - INFO - [ANALITICA] 📥 Procesando pedido 1951eabb (correlationId: 48ad59b0-12eb-4928-b057-3b331a9d5e8c, retry: 0)
+2025-10-23 13:59:23 - BookStore - INFO - [INVENTARIO_FISICO] 📥 Procesando pedido 1951eabb (correlationId: 48ad59b0-12eb-4928-b057-3b331a9d5e8c, retry: 0)
+2025-10-23 13:59:23 - BookStore - INFO - [REPARTIDOR_NACIONAL] 📥 Procesando pedido 1951eabb (correlationId: 48ad59b0-12eb-4928-b057-3b331a9d5e8c, retry: 0)
+2025-10-23 13:59:23 - BookStore - INFO - [REPARTIDOR_BOGOTA] 📥 Procesando pedido 1951eabb (correlationId: 48ad59b0-12eb-4928-b057-3b331a9d5e8c, retry: 0)
+2025-10-23 13:59:23 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.difusion | Routing Key: broadcast → notificaciones, registro, monitoreo, analitica-replicada
+2025-10-23 13:59:23 - BookStore - INFO - PEDIDO CREADO - ID: 1951eabb | Usuario: user1@gmail.com | Total: $115,000 | Exchange: AUTOMATICO
+2025-10-23 13:59:23 - BookStore - INFO - [ANALITICA] ✅ Pedido 1951eabb procesado exitosamente
+2025-10-23 13:59:23 - BookStore - INFO - [MONITOREO] 📥 Procesando pedido 1951eabb (correlationId: 48ad59b0-12eb-4928-b057-3b331a9d5e8c, retry: 0)
+2025-10-23 13:59:23 - BookStore - INFO - [NOTIFICACIONES] 📥 Procesando pedido 1951eabb (correlationId: 48ad59b0-12eb-4928-b057-3b331a9d5e8c, retry: 0)
+2025-10-23 13:59:23 - BookStore - INFO - [REGISTRO] 📥 Procesando pedido 1951eabb (correlationId: 48ad59b0-12eb-4928-b057-3b331a9d5e8c, retry: 0)
+2025-10-23 13:59:23 - BookStore - INFO - Pedido 1951eabb procesado con correlationId 48ad59b0-12eb-4928-b057-3b331a9d5e8c
+2025-10-23 13:59:23 - BookStore - INFO - [NOTIFICACIONES] ✅ Pedido 1951eabb procesado exitosamente
+2025-10-23 13:59:23 - BookStore - INFO - [MONITOREO] ✅ Pedido 1951eabb procesado exitosamente
+2025-10-23 13:59:23 - BookStore - INFO - [REGISTRO] ✅ Pedido 1951eabb procesado exitosamente
+2025-10-23 13:59:24 - BookStore - INFO - [INVENTARIO] ✅ Pedido 1951eabb procesado exitosamente
+2025-10-23 13:59:24 - BookStore - INFO - [REPARTIDOR_NACIONAL] ✅ Pedido 1951eabb procesado exitosamente
+2025-10-23 13:59:24 - BookStore - INFO - [REPARTIDOR_BOGOTA] ✅ Pedido 1951eabb procesado exitosamente
+2025-10-23 13:59:24 - BookStore - INFO - [INVENTARIO_FISICO] ✅ Pedido 1951eabb procesado exitosamente
+2025-10-23 13:59:24 - BookStore - INFO - [FACTURACION] ✅ Pedido 1951eabb procesado exitosamente
+2025-10-23 14:00:06 - BookStore - INFO - MENSAJE ENVIADO - Exchange: pedido.directo | Routing Key: pedido.facturacion → pedido.facturacion.cola
+2025-10-23 14:00:06 - BookStore - INFO - MENSAJE ENVIADO - Exchange: pedido.directo | Routing Key: pedido.inventario → pedido.inventario.cola
+2025-10-23 14:00:06 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.segmentada | Routing Key: analitica.compra.technology → analitica.cola
+2025-10-23 14:00:06 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.segmentada | Routing Key: inventario.fisico.actualizacion → inventario.fisico.cola
+2025-10-23 14:00:06 - BookStore - INFO - [FACTURACION] 📥 Procesando pedido 40282f95 (correlationId: f7490eba-444b-40ca-96ad-c8f4621886bf, retry: 0)
+2025-10-23 14:00:06 - BookStore - INFO - [INVENTARIO] 📥 Procesando pedido 40282f95 (correlationId: f7490eba-444b-40ca-96ad-c8f4621886bf, retry: 0)
+2025-10-23 14:00:06 - BookStore - INFO - [INVENTARIO_FISICO] 📥 Procesando pedido 40282f95 (correlationId: f7490eba-444b-40ca-96ad-c8f4621886bf, retry: 0)
+2025-10-23 14:00:06 - BookStore - INFO - [ANALITICA] 📥 Procesando pedido 40282f95 (correlationId: f7490eba-444b-40ca-96ad-c8f4621886bf, retry: 0)
+2025-10-23 14:00:06 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.segmentada | Routing Key: repartidor.region.bogota → repartidor.region.bogota.cola
+2025-10-23 14:00:06 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.difusion | Routing Key: broadcast → notificaciones, registro, monitoreo, analitica-replicada
+2025-10-23 14:00:06 - BookStore - INFO - PEDIDO CREADO - ID: 40282f95 | Usuario: user1@gmail.com | Total: $65,000 | Exchange: AUTOMATICO
+2025-10-23 14:00:06 - BookStore - INFO - [REPARTIDOR_NACIONAL] 📥 Procesando pedido 40282f95 (correlationId: f7490eba-444b-40ca-96ad-c8f4621886bf, retry: 0)
+2025-10-23 14:00:06 - BookStore - INFO - [REPARTIDOR_BOGOTA] 📥 Procesando pedido 40282f95 (correlationId: f7490eba-444b-40ca-96ad-c8f4621886bf, retry: 0)
+2025-10-23 14:00:06 - BookStore - INFO - [MONITOREO] 📥 Procesando pedido 40282f95 (correlationId: f7490eba-444b-40ca-96ad-c8f4621886bf, retry: 0)
+2025-10-23 14:00:06 - BookStore - INFO - [NOTIFICACIONES] 📥 Procesando pedido 40282f95 (correlationId: f7490eba-444b-40ca-96ad-c8f4621886bf, retry: 0)
+2025-10-23 14:00:06 - BookStore - INFO - [REGISTRO] 📥 Procesando pedido 40282f95 (correlationId: f7490eba-444b-40ca-96ad-c8f4621886bf, retry: 0)
+2025-10-23 14:00:06 - BookStore - INFO - [ANALITICA] ✅ Pedido 40282f95 procesado exitosamente
+2025-10-23 14:00:06 - BookStore - INFO - [MONITOREO] ✅ Pedido 40282f95 procesado exitosamente
+2025-10-23 14:00:06 - BookStore - INFO - [NOTIFICACIONES] ✅ Pedido 40282f95 procesado exitosamente
+2025-10-23 14:00:06 - BookStore - INFO - [REGISTRO] ✅ Pedido 40282f95 procesado exitosamente
+2025-10-23 14:00:06 - BookStore - INFO - Pedido 40282f95 procesado con correlationId f7490eba-444b-40ca-96ad-c8f4621886bf
+2025-10-23 14:00:07 - BookStore - INFO - [INVENTARIO] ✅ Pedido 40282f95 procesado exitosamente
+2025-10-23 14:00:07 - BookStore - INFO - [REPARTIDOR_NACIONAL] ✅ Pedido 40282f95 procesado exitosamente
+2025-10-23 14:00:07 - BookStore - INFO - [REPARTIDOR_BOGOTA] ✅ Pedido 40282f95 procesado exitosamente
+2025-10-23 14:00:07 - BookStore - INFO - [INVENTARIO_FISICO] ✅ Pedido 40282f95 procesado exitosamente
+2025-10-23 14:00:07 - BookStore - INFO - [FACTURACION] ✅ Pedido 40282f95 procesado exitosamente
+2025-10-23 14:07:54 - BookStore - INFO - Usuario autenticado: user1@gmail.com
+2025-10-23 14:07:58 - BookStore - INFO - MENSAJE ENVIADO - Exchange: pedido.directo | Routing Key: pedido.facturacion → pedido.facturacion.cola
+2025-10-23 14:07:58 - BookStore - INFO - MENSAJE ENVIADO - Exchange: pedido.directo | Routing Key: pedido.inventario → pedido.inventario.cola
+2025-10-23 14:07:58 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.segmentada | Routing Key: analitica.compra.fiction → analitica.cola
+2025-10-23 14:07:58 - BookStore - INFO - [FACTURACION] 📥 Procesando pedido 390807c5 (correlationId: a198ea88-3f53-4c39-9af4-858394872829, retry: 0)
+2025-10-23 14:07:58 - BookStore - INFO - [INVENTARIO] 📥 Procesando pedido 390807c5 (correlationId: a198ea88-3f53-4c39-9af4-858394872829, retry: 0)
+2025-10-23 14:07:58 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.segmentada | Routing Key: inventario.fisico.actualizacion → inventario.fisico.cola
+2025-10-23 14:07:58 - BookStore - INFO - [ANALITICA] 📥 Procesando pedido 390807c5 (correlationId: a198ea88-3f53-4c39-9af4-858394872829, retry: 0)
+2025-10-23 14:07:58 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.segmentada | Routing Key: repartidor.region.bogota → repartidor.region.bogota.cola
+2025-10-23 14:07:58 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.difusion | Routing Key: broadcast → notificaciones, registro, monitoreo, analitica-replicada
+2025-10-23 14:07:58 - BookStore - INFO - [INVENTARIO_FISICO] 📥 Procesando pedido 390807c5 (correlationId: a198ea88-3f53-4c39-9af4-858394872829, retry: 0)
+2025-10-23 14:07:58 - BookStore - INFO - PEDIDO CREADO - ID: 390807c5 | Usuario: user1@gmail.com | Total: $25,000 | Exchange: AUTOMATICO
+2025-10-23 14:07:58 - BookStore - INFO - [ANALITICA] ✅ Pedido 390807c5 procesado exitosamente
+2025-10-23 14:07:58 - BookStore - INFO - [REPARTIDOR_NACIONAL] 📥 Procesando pedido 390807c5 (correlationId: a198ea88-3f53-4c39-9af4-858394872829, retry: 0)
+2025-10-23 14:07:58 - BookStore - INFO - [REPARTIDOR_BOGOTA] 📥 Procesando pedido 390807c5 (correlationId: a198ea88-3f53-4c39-9af4-858394872829, retry: 0)
+2025-10-23 14:07:58 - BookStore - INFO - [REGISTRO] 📥 Procesando pedido 390807c5 (correlationId: a198ea88-3f53-4c39-9af4-858394872829, retry: 0)
+2025-10-23 14:07:58 - BookStore - INFO - [MONITOREO] 📥 Procesando pedido 390807c5 (correlationId: a198ea88-3f53-4c39-9af4-858394872829, retry: 0)
+2025-10-23 14:07:58 - BookStore - INFO - [NOTIFICACIONES] 📥 Procesando pedido 390807c5 (correlationId: a198ea88-3f53-4c39-9af4-858394872829, retry: 0)
+2025-10-23 14:07:58 - BookStore - INFO - [NOTIFICACIONES] ✅ Pedido 390807c5 procesado exitosamente
+2025-10-23 14:07:58 - BookStore - INFO - [REGISTRO] ✅ Pedido 390807c5 procesado exitosamente
+2025-10-23 14:07:58 - BookStore - INFO - [MONITOREO] ✅ Pedido 390807c5 procesado exitosamente
+2025-10-23 14:07:58 - BookStore - INFO - Pedido 390807c5 procesado con correlationId a198ea88-3f53-4c39-9af4-858394872829
+2025-10-23 14:07:58 - BookStore - INFO - [INVENTARIO] ✅ Pedido 390807c5 procesado exitosamente
+2025-10-23 14:07:58 - BookStore - INFO - [REPARTIDOR_NACIONAL] ✅ Pedido 390807c5 procesado exitosamente
+2025-10-23 14:07:58 - BookStore - INFO - [REPARTIDOR_BOGOTA] ✅ Pedido 390807c5 procesado exitosamente
+2025-10-23 14:07:58 - BookStore - INFO - [INVENTARIO_FISICO] ✅ Pedido 390807c5 procesado exitosamente
+2025-10-23 14:07:59 - BookStore - INFO - [FACTURACION] ✅ Pedido 390807c5 procesado exitosamente
+2025-10-23 14:15:44 - BookStore - INFO - Usuario autenticado: user1@gmail.com
+2025-10-23 14:15:47 - BookStore - INFO - MENSAJE ENVIADO - Exchange: pedido.directo | Routing Key: pedido.facturacion → pedido.facturacion.cola
+2025-10-23 14:15:47 - BookStore - INFO - MENSAJE ENVIADO - Exchange: pedido.directo | Routing Key: pedido.inventario → pedido.inventario.cola
+2025-10-23 14:15:47 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.segmentada | Routing Key: analitica.compra.fiction → analitica.cola
+2025-10-23 14:15:47 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.segmentada | Routing Key: inventario.fisico.actualizacion → inventario.fisico.cola
+2025-10-23 14:15:47 - BookStore - INFO - [FACTURACION] 📥 Procesando pedido 8d8ecf77 (correlationId: 316fd8be-d935-4428-96f1-2d20e6f12ce4, retry: 0)
+2025-10-23 14:15:47 - BookStore - INFO - [INVENTARIO] 📥 Procesando pedido 8d8ecf77 (correlationId: 316fd8be-d935-4428-96f1-2d20e6f12ce4, retry: 0)
+2025-10-23 14:15:47 - BookStore - INFO - [ANALITICA] 📥 Procesando pedido 8d8ecf77 (correlationId: 316fd8be-d935-4428-96f1-2d20e6f12ce4, retry: 0)
+2025-10-23 14:15:47 - BookStore - INFO - [INVENTARIO_FISICO] 📥 Procesando pedido 8d8ecf77 (correlationId: 316fd8be-d935-4428-96f1-2d20e6f12ce4, retry: 0)
+2025-10-23 14:15:47 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.segmentada | Routing Key: repartidor.region.bogota → repartidor.region.bogota.cola
+2025-10-23 14:15:47 - BookStore - INFO - [REPARTIDOR_BOGOTA] 📥 Procesando pedido 8d8ecf77 (correlationId: 316fd8be-d935-4428-96f1-2d20e6f12ce4, retry: 0)
+2025-10-23 14:15:47 - BookStore - INFO - [REPARTIDOR_NACIONAL] 📥 Procesando pedido 8d8ecf77 (correlationId: 316fd8be-d935-4428-96f1-2d20e6f12ce4, retry: 0)
+2025-10-23 14:15:47 - BookStore - INFO - [ANALITICA] ✅ Pedido 8d8ecf77 procesado exitosamente
+2025-10-23 14:15:47 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.difusion | Routing Key: broadcast → notificaciones, registro, monitoreo, analitica-replicada
+2025-10-23 14:15:47 - BookStore - INFO - PEDIDO CREADO - ID: 8d8ecf77 | Usuario: user1@gmail.com | Total: $25,000 | Exchange: AUTOMATICO
+2025-10-23 14:15:47 - BookStore - INFO - [NOTIFICACIONES] 📥 Procesando pedido 8d8ecf77 (correlationId: 316fd8be-d935-4428-96f1-2d20e6f12ce4, retry: 0)
+2025-10-23 14:15:47 - BookStore - INFO - [MONITOREO] 📥 Procesando pedido 8d8ecf77 (correlationId: 316fd8be-d935-4428-96f1-2d20e6f12ce4, retry: 0)
+2025-10-23 14:15:47 - BookStore - INFO - [REGISTRO] 📥 Procesando pedido 8d8ecf77 (correlationId: 316fd8be-d935-4428-96f1-2d20e6f12ce4, retry: 0)
+2025-10-23 14:15:47 - BookStore - INFO - [NOTIFICACIONES] ✅ Pedido 8d8ecf77 procesado exitosamente
+2025-10-23 14:15:47 - BookStore - INFO - [REGISTRO] ✅ Pedido 8d8ecf77 procesado exitosamente
+2025-10-23 14:15:47 - BookStore - INFO - Pedido 8d8ecf77 procesado con correlationId 316fd8be-d935-4428-96f1-2d20e6f12ce4
+2025-10-23 14:15:47 - BookStore - INFO - [MONITOREO] ✅ Pedido 8d8ecf77 procesado exitosamente
+2025-10-23 14:15:47 - BookStore - INFO - [INVENTARIO] ✅ Pedido 8d8ecf77 procesado exitosamente
+2025-10-23 14:15:47 - BookStore - INFO - [REPARTIDOR_BOGOTA] ✅ Pedido 8d8ecf77 procesado exitosamente
+2025-10-23 14:15:47 - BookStore - INFO - [REPARTIDOR_NACIONAL] ✅ Pedido 8d8ecf77 procesado exitosamente
+2025-10-23 14:15:47 - BookStore - INFO - [INVENTARIO_FISICO] ✅ Pedido 8d8ecf77 procesado exitosamente
+2025-10-23 14:15:47 - BookStore - INFO - [FACTURACION] ✅ Pedido 8d8ecf77 procesado exitosamente
+2025-10-23 14:22:09 - BookStore - INFO - MENSAJE ENVIADO - Exchange: pedido.directo | Routing Key: pedido.facturacion → pedido.facturacion.cola
+2025-10-23 14:22:09 - BookStore - INFO - MENSAJE ENVIADO - Exchange: pedido.directo | Routing Key: pedido.inventario → pedido.inventario.cola
+2025-10-23 14:22:09 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.segmentada | Routing Key: analitica.compra.fiction → analitica.cola
+2025-10-23 14:22:09 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.segmentada | Routing Key: inventario.fisico.actualizacion → inventario.fisico.cola
+2025-10-23 14:22:09 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.segmentada | Routing Key: repartidor.region.bogota → repartidor.region.bogota.cola
+2025-10-23 14:22:09 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.difusion | Routing Key: broadcast → notificaciones, registro, monitoreo, analitica-replicada
+2025-10-23 14:22:09 - BookStore - INFO - PEDIDO CREADO - ID: TEST-DEBUG-001 | Usuario: test@debug.com | Total: $50,000 | Exchange: AUTOMATICO
+2025-10-23 14:24:31 - BookStore - INFO - [FACTURACION] 📥 Procesando pedido TEST-DEBUG-001 (correlationId: ce6cef9c-3a69-4212-b8a9-98a0a599c710, retry: 0)
+2025-10-23 14:24:31 - BookStore - INFO - [INVENTARIO] 📥 Procesando pedido TEST-DEBUG-001 (correlationId: ce6cef9c-3a69-4212-b8a9-98a0a599c710, retry: 0)
+2025-10-23 14:24:32 - BookStore - INFO - [ANALITICA] 📥 Procesando pedido TEST-DEBUG-001 (correlationId: ce6cef9c-3a69-4212-b8a9-98a0a599c710, retry: 0)
+2025-10-23 14:24:32 - BookStore - INFO - [ANALITICA] ✅ Pedido TEST-DEBUG-001 procesado exitosamente
+2025-10-23 14:24:32 - BookStore - INFO - [FACTURACION] ✅ Pedido TEST-DEBUG-001 procesado exitosamente
+2025-10-23 14:24:32 - BookStore - INFO - [INVENTARIO] ✅ Pedido TEST-DEBUG-001 procesado exitosamente
+2025-10-23 14:24:32 - BookStore - INFO - [INVENTARIO_FISICO] 📥 Procesando pedido TEST-DEBUG-001 (correlationId: ce6cef9c-3a69-4212-b8a9-98a0a599c710, retry: 0)
+2025-10-23 14:24:32 - BookStore - INFO - [REPARTIDOR_BOGOTA] 📥 Procesando pedido TEST-DEBUG-001 (correlationId: ce6cef9c-3a69-4212-b8a9-98a0a599c710, retry: 0)
+2025-10-23 14:24:32 - BookStore - INFO - [REPARTIDOR_NACIONAL] 📥 Procesando pedido TEST-DEBUG-001 (correlationId: ce6cef9c-3a69-4212-b8a9-98a0a599c710, retry: 0)
+2025-10-23 14:24:32 - BookStore - INFO - [INVENTARIO_FISICO] ✅ Pedido TEST-DEBUG-001 procesado exitosamente
+2025-10-23 14:24:32 - BookStore - INFO - [REPARTIDOR_BOGOTA] ✅ Pedido TEST-DEBUG-001 procesado exitosamente
+2025-10-23 14:24:32 - BookStore - INFO - [NOTIFICACIONES] 📥 Procesando pedido TEST-DEBUG-001 (correlationId: ce6cef9c-3a69-4212-b8a9-98a0a599c710, retry: 0)
+2025-10-23 14:24:32 - BookStore - INFO - [NOTIFICACIONES] ✅ Pedido TEST-DEBUG-001 procesado exitosamente
+2025-10-23 14:24:33 - BookStore - INFO - [REPARTIDOR_NACIONAL] ✅ Pedido TEST-DEBUG-001 procesado exitosamente
+2025-10-23 14:24:33 - BookStore - INFO - [REGISTRO] 📥 Procesando pedido TEST-DEBUG-001 (correlationId: ce6cef9c-3a69-4212-b8a9-98a0a599c710, retry: 0)
+2025-10-23 14:24:33 - BookStore - INFO - [REGISTRO] ✅ Pedido TEST-DEBUG-001 procesado exitosamente
+2025-10-23 14:24:33 - BookStore - INFO - [MONITOREO] 📥 Procesando pedido TEST-DEBUG-001 (correlationId: ce6cef9c-3a69-4212-b8a9-98a0a599c710, retry: 0)
+2025-10-23 14:24:33 - BookStore - INFO - [MONITOREO] ✅ Pedido TEST-DEBUG-001 procesado exitosamente
+2025-10-23 14:24:43 - BookStore - INFO - Usuario autenticado: user1@gmail.com
+2025-10-23 14:24:47 - BookStore - INFO - MENSAJE ENVIADO - Exchange: pedido.directo | Routing Key: pedido.facturacion → pedido.facturacion.cola
+2025-10-23 14:24:47 - BookStore - INFO - MENSAJE ENVIADO - Exchange: pedido.directo | Routing Key: pedido.inventario → pedido.inventario.cola
+2025-10-23 14:24:47 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.segmentada | Routing Key: analitica.compra.fiction → analitica.cola
+2025-10-23 14:24:47 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.segmentada | Routing Key: inventario.fisico.actualizacion → inventario.fisico.cola
+2025-10-23 14:24:47 - BookStore - INFO - [FACTURACION] 📥 Procesando pedido 7df1ef29 (correlationId: dd2df4f4-50fd-47c1-9840-d971abe6c86a, retry: 0)
+2025-10-23 14:24:47 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.segmentada | Routing Key: repartidor.region.bogota → repartidor.region.bogota.cola
+2025-10-23 14:24:47 - BookStore - INFO - [INVENTARIO] 📥 Procesando pedido 7df1ef29 (correlationId: dd2df4f4-50fd-47c1-9840-d971abe6c86a, retry: 0)
+2025-10-23 14:24:47 - BookStore - INFO - [ANALITICA] 📥 Procesando pedido 7df1ef29 (correlationId: dd2df4f4-50fd-47c1-9840-d971abe6c86a, retry: 0)
+2025-10-23 14:24:47 - BookStore - INFO - [INVENTARIO_FISICO] 📥 Procesando pedido 7df1ef29 (correlationId: dd2df4f4-50fd-47c1-9840-d971abe6c86a, retry: 0)
+2025-10-23 14:24:47 - BookStore - INFO - [REPARTIDOR_NACIONAL] 📥 Procesando pedido 7df1ef29 (correlationId: dd2df4f4-50fd-47c1-9840-d971abe6c86a, retry: 0)
+2025-10-23 14:24:47 - BookStore - INFO - [REPARTIDOR_BOGOTA] 📥 Procesando pedido 7df1ef29 (correlationId: dd2df4f4-50fd-47c1-9840-d971abe6c86a, retry: 0)
+2025-10-23 14:24:47 - BookStore - INFO - [ANALITICA] ✅ Pedido 7df1ef29 procesado exitosamente
+2025-10-23 14:24:47 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.difusion | Routing Key: broadcast → notificaciones, registro, monitoreo, analitica-replicada
+2025-10-23 14:24:47 - BookStore - INFO - [REGISTRO] 📥 Procesando pedido 7df1ef29 (correlationId: dd2df4f4-50fd-47c1-9840-d971abe6c86a, retry: 0)
+2025-10-23 14:24:47 - BookStore - INFO - [NOTIFICACIONES] 📥 Procesando pedido 7df1ef29 (correlationId: dd2df4f4-50fd-47c1-9840-d971abe6c86a, retry: 0)
+2025-10-23 14:24:47 - BookStore - INFO - [MONITOREO] 📥 Procesando pedido 7df1ef29 (correlationId: dd2df4f4-50fd-47c1-9840-d971abe6c86a, retry: 0)
+2025-10-23 14:24:47 - BookStore - INFO - PEDIDO CREADO - ID: 7df1ef29 | Usuario: user1@gmail.com | Total: $38,000 | Exchange: AUTOMATICO
+2025-10-23 14:24:47 - BookStore - INFO - [REGISTRO] ✅ Pedido 7df1ef29 procesado exitosamente
+2025-10-23 14:24:47 - BookStore - INFO - [NOTIFICACIONES] ✅ Pedido 7df1ef29 procesado exitosamente
+2025-10-23 14:24:47 - BookStore - INFO - [MONITOREO] ✅ Pedido 7df1ef29 procesado exitosamente
+2025-10-23 14:24:47 - BookStore - INFO - Pedido 7df1ef29 procesado con correlationId dd2df4f4-50fd-47c1-9840-d971abe6c86a
+2025-10-23 14:24:48 - BookStore - INFO - [INVENTARIO] ✅ Pedido 7df1ef29 procesado exitosamente
+2025-10-23 14:24:48 - BookStore - INFO - [REPARTIDOR_NACIONAL] ✅ Pedido 7df1ef29 procesado exitosamente
+2025-10-23 14:24:48 - BookStore - INFO - [REPARTIDOR_BOGOTA] ✅ Pedido 7df1ef29 procesado exitosamente
+2025-10-23 14:24:48 - BookStore - INFO - [INVENTARIO_FISICO] ✅ Pedido 7df1ef29 procesado exitosamente
+2025-10-23 14:24:48 - BookStore - INFO - [FACTURACION] ✅ Pedido 7df1ef29 procesado exitosamente
+2025-10-23 14:31:16 - BookStore - INFO - MENSAJE ENVIADO - Exchange: pedido.directo | Routing Key: pedido.facturacion → pedido.facturacion.cola
+2025-10-23 14:31:16 - BookStore - INFO - MENSAJE ENVIADO - Exchange: pedido.directo | Routing Key: pedido.inventario → pedido.inventario.cola
+2025-10-23 14:31:16 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.segmentada | Routing Key: analitica.compra.fiction → analitica.cola
+2025-10-23 14:31:16 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.segmentada | Routing Key: inventario.fisico.actualizacion → inventario.fisico.cola
+2025-10-23 14:31:16 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.segmentada | Routing Key: repartidor.region.bogota → repartidor.region.bogota.cola
+2025-10-23 14:31:16 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.difusion | Routing Key: broadcast → notificaciones, registro, monitoreo, analitica-replicada
+2025-10-23 14:31:16 - BookStore - INFO - PEDIDO CREADO - ID: TEST-DEBUG-001 | Usuario: test@debug.com | Total: $50,000 | Exchange: AUTOMATICO
+2025-10-23 14:34:41 - BookStore - INFO - Usuario autenticado: user1@gmail.com
+2025-10-23 14:34:56 - BookStore - INFO - MENSAJE ENVIADO - Exchange: pedido.directo | Routing Key: pedido.facturacion → pedido.facturacion.cola
+2025-10-23 14:34:56 - BookStore - INFO - MENSAJE ENVIADO - Exchange: pedido.directo | Routing Key: pedido.inventario → pedido.inventario.cola
+2025-10-23 14:34:56 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.segmentada | Routing Key: analitica.compra.fiction → analitica.cola
+2025-10-23 14:34:56 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.segmentada | Routing Key: inventario.fisico.actualizacion → inventario.fisico.cola
+2025-10-23 14:34:56 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.segmentada | Routing Key: repartidor.region.bogota → repartidor.region.bogota.cola
+2025-10-23 14:34:56 - BookStore - INFO - [FACTURACION] 📥 Procesando pedido c5dab6ea (correlationId: 99c2e369-8589-412b-a923-a3b4c59ff3b4, retry: 0)
+2025-10-23 14:34:56 - BookStore - INFO - [INVENTARIO] 📥 Procesando pedido c5dab6ea (correlationId: 99c2e369-8589-412b-a923-a3b4c59ff3b4, retry: 0)
+2025-10-23 14:34:56 - BookStore - INFO - [ANALITICA] 📥 Procesando pedido c5dab6ea (correlationId: 99c2e369-8589-412b-a923-a3b4c59ff3b4, retry: 0)
+2025-10-23 14:34:56 - BookStore - INFO - [REPARTIDOR_NACIONAL] 📥 Procesando pedido c5dab6ea (correlationId: 99c2e369-8589-412b-a923-a3b4c59ff3b4, retry: 0)
+2025-10-23 14:34:56 - BookStore - INFO - [INVENTARIO_FISICO] 📥 Procesando pedido c5dab6ea (correlationId: 99c2e369-8589-412b-a923-a3b4c59ff3b4, retry: 0)
+2025-10-23 14:34:56 - BookStore - INFO - [REPARTIDOR_BOGOTA] 📥 Procesando pedido c5dab6ea (correlationId: 99c2e369-8589-412b-a923-a3b4c59ff3b4, retry: 0)
+2025-10-23 14:34:56 - BookStore - INFO - [ANALITICA] ✅ Pedido c5dab6ea procesado exitosamente
+2025-10-23 14:34:56 - BookStore - INFO - [MONITOREO] 📥 Procesando pedido c5dab6ea (correlationId: 99c2e369-8589-412b-a923-a3b4c59ff3b4, retry: 0)
+2025-10-23 14:34:56 - BookStore - INFO - [NOTIFICACIONES] 📥 Procesando pedido c5dab6ea (correlationId: 99c2e369-8589-412b-a923-a3b4c59ff3b4, retry: 0)
+2025-10-23 14:34:56 - BookStore - INFO - [REGISTRO] 📥 Procesando pedido c5dab6ea (correlationId: 99c2e369-8589-412b-a923-a3b4c59ff3b4, retry: 0)
+2025-10-23 14:34:56 - BookStore - INFO - MENSAJE ENVIADO - Exchange: compra.difusion | Routing Key: broadcast → notificaciones, registro, monitoreo, analitica-replicada
+2025-10-23 14:34:56 - BookStore - INFO - PEDIDO CREADO - ID: c5dab6ea | Usuario: user1@gmail.com | Total: $675,000 | Exchange: AUTOMATICO
+2025-10-23 14:34:56 - BookStore - INFO - [MONITOREO] ✅ Pedido c5dab6ea procesado exitosamente
+2025-10-23 14:34:56 - BookStore - INFO - [NOTIFICACIONES] ✅ Pedido c5dab6ea procesado exitosamente
+2025-10-23 14:34:56 - BookStore - INFO - [REGISTRO] ✅ Pedido c5dab6ea procesado exitosamente
+2025-10-23 14:34:56 - BookStore - INFO - Pedido c5dab6ea procesado con correlationId 99c2e369-8589-412b-a923-a3b4c59ff3b4
+2025-10-23 14:34:56 - BookStore - INFO - [REPARTIDOR_NACIONAL] ✅ Pedido c5dab6ea procesado exitosamente
+2025-10-23 14:34:56 - BookStore - INFO - [INVENTARIO] ✅ Pedido c5dab6ea procesado exitosamente
+2025-10-23 14:34:56 - BookStore - INFO - [REPARTIDOR_BOGOTA] ✅ Pedido c5dab6ea procesado exitosamente
+2025-10-23 14:34:56 - BookStore - INFO - [INVENTARIO_FISICO] ✅ Pedido c5dab6ea procesado exitosamente
+2025-10-23 14:34:56 - BookStore - INFO - [FACTURACION] ✅ Pedido c5dab6ea procesado exitosamente
